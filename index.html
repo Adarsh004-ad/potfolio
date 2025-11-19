@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adarsh Kumar  |  Developer Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root { --transition: 200ms; }
+    html { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    /* Small custom utility to mimic some apply usage */
+    .nav-link { @apply text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors px-3 py-2 rounded-md text-sm font-medium; }
+    /* Make sure message box is readable in both themes */
+    #message-box { transition: opacity var(--transition) ease; }
+  </style>
+</head>
+<body class="bg-white dark:bg-gray-950 text-gray-900 dark:text-white transition-colors duration-500">
+
+  <!-- HEADER / NAV -->
+  <header class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#about" class="flex items-center gap-2">
+          <h1 class="text-2xl font-bold text-gray-900 dark:text-white">Adarsh<span class="text-indigo-600">.Kumar</span></h1>
+          <span class="sr-only">Adarsh Kumar portfolio</span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex items-center space-x-4">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <!-- Theme toggle -->
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="p-2 rounded-full text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+            <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          </button>
+
+          <!-- Mobile menu button -->
+          <button id="mobile-menu-button" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden p-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">
+            <span class="sr-only">Open menu</span>
+            <!-- hamburger -->
+            <svg id="hamburger-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <!-- close icon hidden -->
+            <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+      <div class="px-4 pt-4 pb-6 space-y-1">
+        <a href="#about" class="block nav-link">About</a>
+        <a href="#skills" class="block nav-link">Skills</a>
+        <a href="#projects" class="block nav-link">Projects</a>
+        <a href="#contact" class="block nav-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="about" class="py-20 md:py-32 text-center bg-gray-50 dark:bg-gray-900">
+      <div class="max-w-4xl mx-auto px-4">
+        <img src="adarsh picture.jpg" alt="Adarsh Kumar Profile"
+             class="w-32 h-32 rounded-full mx-auto mb-6 object-cover ring-4 ring-indigo-500 shadow-xl" />
+
+        <p class="text-lg font-medium text-indigo-600 dark:text-indigo-400 mb-2">Hello, I'm Adarsh Kumar </p>
+        <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 dark:text-white leading-tight mb-4">Developer</h2>
+
+        <p id="hero-bio" class="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-8">
+          I'm a passionate Developer with 1+ years of experience specializing in scalable web applications using HTML, CSS, JavaScript, and Node.js. I focus on building high-performance, accessible products from concept to deployment.
+        </p>
+
+        <div class="flex justify-center gap-4">
+          <a href="#contact" class="px-8 py-3 bg-indigo-600 text-white font-semibold rounded-xl shadow-lg hover:bg-indigo-700 transition-transform transform hover:scale-[1.02]">Get In Touch</a>
+          <a href="https://www.linkedin.com/in/adarsh-kumar-singh-195637270/" target="_blank" rel="noopener noreferrer"
+             class="px-8 py-3 bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-200 font-semibold rounded-xl border border-gray-300 dark:border-gray-700 shadow-md hover:bg-gray-100 dark:hover:bg-gray-700 transition-transform transform hover:scale-[1.02]">
+            View LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-16 bg-white dark:bg-gray-950">
+      <div class="max-w-7xl mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center text-gray-900 dark:text-white mb-4">Core Skills & Expertise</h3>
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">A snapshot of the tools and technologies I use.</p>
+
+        <div id="skills-container" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-16 bg-gray-50 dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center text-gray-900 dark:text-white mb-4">Featured Work</h3>
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-12 max-w-3xl mx-auto">Recent projects showcasing modern design and development.</p>
+
+        <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16 bg-white dark:bg-gray-950">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="bg-indigo-50 dark:bg-gray-800 p-8 md:p-12 rounded-2xl shadow-2xl">
+          <h3 class="text-3xl font-bold text-center text-gray-900 dark:text-white mb-4">Let's Build Something Great</h3>
+          <p class="text-center text-gray-700 dark:text-gray-300 mb-8">I am open to opportunities, collaborations, and contract work. Drop a line and let's chat.</p>
+
+          <div class="flex justify-center gap-6 mb-8">
+            <a href="mailto:alex.johnson@example.com" class="flex flex-col items-center text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400">
+              <!-- mail icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.83 1.83 0 0 1-2.06 0L2 7"/></svg>
+              <span class="text-sm mt-1">Email</span>
+            </a>
+            <a href="https://www.linkedin.com/in/adarsh-kumar-singh-195637270/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span class="text-sm mt-1">LinkedIn</span>
+            </a>
+            <a href="https://github.com/Adarsh004-ad" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3-1 3-3 3-5 0-1.2-.5-2.2-1.5-3.2A4.2 4.2 0 0 0 16 3c-1.5 0-2.5.6-3.8 1.8a12 12 0 0 0-4.4 0C6.5 3.6 5.5 3 4 3a4.2 4.2 0 0 0-1 3.5c-1 1-1.5 2-1.5 3.2 0 2 0 4 3 5a4.8 4.8 0 0 0-1 3.5v4"/></svg>
+              <span class="text-sm mt-1">GitHub</span>
+            </a>
+          </div>
+
+          <form id="contact-form" class="space-y-4" onsubmit="event.preventDefault(); handleContactSubmit();">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <input id="name" type="text" placeholder="Your Name" required class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 dark:bg-gray-700 dark:text-white" />
+              <input id="email" type="email" placeholder="alex.johnson@example.com" required class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 dark:bg-gray-700 dark:text-white" />
+            </div>
+            <textarea id="message" placeholder="Your Message" rows="4" required class="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 dark:bg-gray-700 dark:text-white"></textarea>
+            <button type="submit" class="w-full py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition-transform transform hover:scale-[1.005]">
+              Send Message
+            </button>
+          </form>
+
+          <div id="message-box" class="mt-4 p-4 rounded-lg text-center hidden" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 dark:bg-gray-950 py-6">
+    <div class="max-w-7xl mx-auto px-4 text-center text-gray-400 text-sm">
+      <p>&copy; <span id="current-year"></span> PRO. Built with HTML and Tailwind CSS. All rights reserved.</p>
+      <div class="mt-2 flex justify-center gap-4">
+        <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+        <span class="text-gray-600">|</span>
+        <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+        <span class="text-gray-600">|</span>
+        <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    /* ---------------------------
+       Portfolio data (single source)
+       --------------------------- */
+    const PORTFOLIO_DATA = {
+      name: "PRO",
+      tagline: "Developer",
+      bio: "I'm a passionate Developer with 1+ years of experience specializing in scalable web applications using HTML, CSS, JavaScript, and Node.js. My focus is on building high-performance, accessible, and user-centric products from concept to deployment.",
+      skills: [
+        { name: "React", icon: "Code", level: "Expert" },
+        { name: "Javascript", icon: "Terminal", level: "Expert" },
+        { name: "Node.js", icon: "Zap", level: "Advanced" },
+        { name: "Tailwind CSS", icon: "Feather", level: "Advanced" },
+        { name: "Next.js", icon: "Briefcase", level: "Advanced" },
+        { name: "HTML", icon: "Feather", level: "Proficient" },
+      ],
+      projects: [
+        {
+          title: "Adarsh Precast",
+          description: "A platform utilizing Gemini API for real-time document analysis and semantic search, reducing research time by 40%. Built with Next.js and integrated with a scalable serverless backend.",
+          tags: ["Next.js", "Gemini API", "TypeScript", "JavavScript","HTML","CSS"],
+          imageUrl: "image.jpg.png",
+          link: "#"
+        },
+        {
+          title: "E-Commerce Headless CMS",
+          description: "Developed a custom content management system for an e-commerce brand, decoupling the frontend (React) from the backend (Strapi/Node). Improved site speed score by 30 points.",
+          tags: ["React", "Node.js", "Strapi", "MongoDB"],
+          imageUrl: "https://placehold.co/600x400/990000/ffffff?text=E-commerce+CMS",
+          link: "#"
+        },
+        {
+          title: "Financial Dashboard UI",
+          description: "Designed and implemented a real-time financial tracking dashboard with advanced data visualization using D3.js and Recharts. Focused heavily on accessibility and mobile responsiveness.",
+          tags: ["React", "D3.js", "Recharts", "Accessibility"],
+          imageUrl: "https://placehold.co/600x400/336633/ffffff?text=Data+Dashboard",
+          link: "#"
+        }
+      ],
+      contact: {
+        email: "123@gmail.com",
+        linkedin: "https://linkedin.com/in/adarsh-kumar-singh-195637270",
+        github: "https://github.com/Adarsh004-ad"
+      }
+    };
+
+    /* ---------------------------
+       Icons (simple SVG strings)
+       --------------------------- */
+    const ICON_SVG = {
+      Code: `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+      Terminal: `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>`,
+      Zap: `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
+      Feather: `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.67 19a2 2 0 0 0 1.416.71l2.5-.5a1.8 1.8 0 0 0 1.77-1.071c.145-.373.2-.8-.114-1.246l-6.17-6.17a3 3 0 0 0-3.32-.234L11 9l-1.3-1.3A3 3 0 0 0 7 7l-5 5 1.76 1.76"/></svg>`,
+      Briefcase: `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>`,
+      Default: `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`
+    };
+
+    /* ---------------------------
+       Utility: show temporary messages
+       --------------------------- */
+    function showMessage(text, isSuccess = true) {
+      const box = document.getElementById('message-box');
+      box.textContent = text;
+      box.classList.remove('hidden', 'bg-red-100', 'text-red-800', 'bg-green-100', 'text-green-800', 'dark:bg-red-900', 'dark:text-red-300', 'dark:bg-green-900', 'dark:text-green-300');
+      if (isSuccess) {
+        box.classList.add('bg-green-100', 'text-green-800', 'dark:bg-green-900', 'dark:text-green-300');
+      } else {
+        box.classList.add('bg-red-100', 'text-red-800', 'dark:bg-red-900', 'dark:text-red-300');
+      }
+      box.classList.remove('hidden');
+      // hide after 4s
+      setTimeout(() => box.classList.add('hidden'), 4000);
+    }
+
+    /* ---------------------------
+       Render skills & projects
+       --------------------------- */
+    function renderSkills() {
+      const container = document.getElementById('skills-container');
+      if (!container) return;
+      container.innerHTML = PORTFOLIO_DATA.skills.map(skill => {
+        const svg = ICON_SVG[skill.icon] || ICON_SVG.Default;
+        return `
+          <div class="flex flex-col items-center p-6 bg-gray-100 dark:bg-gray-800 rounded-xl shadow-md transform hover:shadow-xl hover:scale-[1.03] transition-all duration-300 text-center">
+            <div class="text-indigo-600 dark:text-indigo-400 mb-3">${svg}</div>
+            <div class="text-lg font-semibold text-gray-900 dark:text-white">${skill.name}</div>
+            <div class="text-sm text-gray-500 dark:text-gray-400 mt-1">${skill.level}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function safeProjectLink(link) {
+      if (!link || link === '#') return 'https://adarsh004-ad.github.io/helloworld/';
+      return link;
+    }
+
+    function renderProjects() {
+      const container = document.getElementById('projects-container');
+      if (!container) return;
+      container.innerHTML = PORTFOLIO_DATA.projects.map(project => {
+        const tagsHtml = (project.tags || []).map(t => `<span class="text-xs font-medium px-3 py-1 bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-300 rounded-full">${t}</span>`).join(' ');
+        const link = safeProjectLink(project.link);
+        const imageAlt = project.title || 'Project image';
+        return `
+          <article class="bg-white dark:bg-gray-800 rounded-xl shadow-xl overflow-hidden border border-gray-200 dark:border-gray-700 transform hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+            <img src="${project.imageUrl}" alt="${imageAlt}" class="w-full h-48 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/3b82f6/ffffff/png?text=Project+Image';" />
+            <div class="p-6">
+              <h4 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">${project.title}</h4>
+              <p class="text-gray-600 dark:text-gray-400 mb-4 text-sm">${project.description}</p>
+              <div class="flex flex-wrap gap-2 mb-4">${tagsHtml}</div>
+              <a href="${link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-indigo-600 dark:text-indigo-400 font-semibold hover:text-indigo-800 dark:hover:text-indigo-300 transition-colors">
+                View Project Case Study
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-1"><path d="M7 7h10v10"/><path d="M7 17L17 7"/></svg>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    /* ---------------------------
+       Dark mode: init & toggle
+       --------------------------- */
+    function updateThemeIcon(isDark) {
+      document.getElementById('moon-icon').classList.toggle('hidden', !isDark);
+      document.getElementById('sun-icon').classList.toggle('hidden', isDark);
+    }
+
+    function setTheme(isDark) {
+      const html = document.documentElement;
+      if (isDark) html.classList.add('dark');
+      else html.classList.remove('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      updateThemeIcon(isDark);
+    }
+
+    function initThemeToggle() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const useDark = saved === 'dark' || (!saved && prefersDark);
+      setTheme(useDark);
+
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        updateThemeIcon(isDark);
+      });
+    }
+
+    /* ---------------------------
+       Mobile menu toggle
+       --------------------------- */
+    function initMobileMenu() {
+      const btn = document.getElementById('mobile-menu-button');
+      const mobile = document.getElementById('mobile-menu');
+      const hamburger = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-icon');
+
+      btn.addEventListener('click', () => {
+        const isOpen = mobile.classList.toggle('hidden') === false;
+        btn.setAttribute('aria-expanded', isOpen);
+        hamburger.classList.toggle('hidden', isOpen);
+        closeIcon.classList.toggle('hidden', !isOpen);
+      });
+    }
+
+    /* ---------------------------
+       Contact form handler (demo)
+       --------------------------- */
+    function handleContactSubmit() {
+      // This is demo-only: show a success message and reset form
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        showMessage('Please fill all fields.', false);
+        return;
+      }
+
+      // In a real site, you would call your backend/email service here.
+      showMessage(`Thanks, ${name}! Your message was received.`, true);
+      document.getElementById('contact-form').reset();
+    }
+
+    /* ---------------------------
+       Init on DOMContentLoaded
+       --------------------------- */
+    document.addEventListener('DOMContentLoaded', () => {
+      // footer year
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      // set hero bio (from data)
+      document.getElementById('hero-bio').textContent = PORTFOLIO_DATA.bio;
+
+      // render dynamic parts
+      renderSkills();
+      renderProjects();
+
+      // behaviors
+      initThemeToggle();
+      initMobileMenu();
+    });
+  </script>
+</body>
+</html>
